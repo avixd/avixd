@@ -1,11 +1,11 @@
 
 # About Me
 
-🎯 Avinash is a Data analyst, [content creator](https://www.youtube.com/@Empower_Data), Data Engineering Enthusiast and an [advocate of life long learning](./Personal-Development.html). 
+🎯 Avinash is a Manager of Data Analytics & Insights who works in Power BI and Microsoft Fabric, shares what he learns on [YouTube](https://www.youtube.com/@Empower_Data), and keeps a record of his [professional development](./Personal-Development.html).
 
-🏄‍♂️ He provides consulting services through [Fiver](https://www.fiverr.com/avinashdudani/create-power-bi-dashboards-or-custom-excel-spreadsheets) and [TopMate.io](https://topmate.io/avinash_dudani) to clients and believes in adding value in our community.
+🌐 See the current portfolio at [avixd.github.io](https://avixd.github.io/).
 
-💬 In his free time, provides solutions on the [Microsoft Fabric Community](https://community.powerbi.com/t5/user/viewprofilepage/user-id/491338) and is a Fabric Superuser as a bi-product.
+💬 In his free time, he answers questions on the [Microsoft Fabric Community](https://community.powerbi.com/t5/user/viewprofilepage/user-id/491338) and is a Fabric Community Super User.
 
 # Blogs
 *[Dynamic (Fiscal / ) YTD metrics in Power BI using Calculation Groups and Field Parameters](./Dynamic-(F)YTD-measures-with-Calculation-Groups-and-Field-Parameters.html).
@@ -33,7 +33,10 @@
 
 # Work Experience
 
-#### **Data Analyst @ Canadian Forces Morales and Welfare Services (_July 2022 - Present_)** 
+#### **Canadian Forces Morale and Welfare Services (CFMWS) – CANEX**
+
+* Manager, Data Analytics & Insights (_November 2025 - Present_)
+* Data Analyst (_July 2022 - November 2025_)
 
 
 #### **Procurement Consultant @ KLB Group (September 2021 - June 2022)** 

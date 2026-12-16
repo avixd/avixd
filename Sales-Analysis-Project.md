@@ -5,7 +5,7 @@
 Using the Adventure Works Database provided by Microsoft, Sales between 2015-2017 are analyzed.
 Two versions are displayed below:
 - An updated version from 2025 due to enhancements in the Power BI Desktop User Interface
-- [Watch a demonstration of the the historical project from 2022](https://github.com/avixd/avixd/blob/main/assets/powerbifiles/SalesAnalysisWalkthrough.mp4)
+- [Watch a demonstration of the historical project from 2022](https://github.com/avixd/avixd/blob/main/assets/powerbifiles/SalesAnalysisWalkthrough.mp4)
 
 ## Updated Version is shown below and a demonstration to the historical report is linked above 
 
@@ -533,7 +533,7 @@ IF(ISBLANK( SWITCH( [MetricVal],
 ```
 
 ## Historical Version Below:
-A [quick demonstration](https://1drv.ms/v/s!AkGuKJKxOlnAgQrVkaSbRyKB1Oef?e=b4LsRw) and [documentation](https://1drv.ms/b/s!AkGuKJKxOlnAgQnnpK9jm-kMUHM6?e=1cqZ8d) of the solution along with the features mentioned below.
+A [quick demonstration](https://github.com/avixd/avixd/blob/main/assets/powerbifiles/SalesAnalysisWalkthrough.mp4) and [documentation](https://github.com/avixd/Adventure-Works-Sales-Analysis/blob/main/Solution%20Explaiation%20and%20How%20To%20Guide.pdf) of the solution along with the features mentioned below.
 
 ### Problem Statements
 1.	Analyze historical sales and profit and territory. 
@@ -550,6 +550,6 @@ A [quick demonstration](https://1drv.ms/v/s!AkGuKJKxOlnAgQrVkaSbRyKB1Oef?e=b4LsR
 5. Drill down Territories By Fiscal Year, Customer Details, and (Sub)/Product Categories.
 6. Page Navigation and Custom Filter Panes.
 
-Click here to download the [raw data](https://github.com/avixd/Adventure-Works-Sales-Analysis/tree/main/archive) and the [Power BI Solution](https://github.com/avixd/Adventure-Works-Sales-Analysis/blob/main/AnalyzedReport_Adventurework.pbix)
+Click here to download the [raw data](https://github.com/avixd/Adventure-Works-Sales-Analysis/tree/main/archive) and the [Power BI Solution](https://github.com/avixd/Adventure-Works-Sales-Analysis/blob/main/AdventureWorks_SalesAnalysis.pbix)
 
 [back](./)

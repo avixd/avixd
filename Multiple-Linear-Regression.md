@@ -58,7 +58,7 @@ y = dataset.iloc[:, 4] #all values from rows in the last column
 
 ```python
 plt.figure(figsize=( 8,8))
-sns.heatmap(X.corr(),annot=True, cmap="coolwarm")
+sns.heatmap(X.corr(numeric_only=True),annot=True, cmap="coolwarm")
 states=pd.get_dummies(X['State'],drop_first=True)
 ```
 
@@ -99,6 +99,8 @@ from sklearn.metrics import r2_score
 score=r2_score(y_test,y_pred) 
 print(score)
 ```
+
+> **Reading the score:** the test set has only 10 rows (50 rows in total), so treat R² as indicative. In repeated 5-fold cross-validation, R&D spend alone scores about as well (0.93) as the full model (0.92).
 
 
 ![profit1](/assets/img/profit1.png)
